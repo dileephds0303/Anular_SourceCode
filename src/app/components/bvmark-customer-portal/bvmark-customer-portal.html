@@ -1,0 +1,119 @@
+
+<!-- Add header component -->
+<!-- <app-header></app-header> -->
+
+<div class="hero-section">
+    <div class="container">
+        <div class="hero-wrapper">
+            <h1 class="hero-heading font-sen">{{langService.labels['heading.label.brandProtectionAndEnhancement']}}</h1>
+            <p class="hero-paragraph">{{langService.labels['content.label.brandProtectionAndEnhancementContent']}} </p>
+        </div>
+    </div>
+</div>
+
+<div>
+    <div class="columns-2 w-row">
+        <div class="column w-col w-col-3"><img src="assets/images/postive1.png" loading="lazy" width="58" alt=""
+                class="image-2">
+            <div class="text-block-2 text-block-3">{{langService.labels['content.label.positiveDifferentiationFromSelfDeclaredClaims']}}</div>
+        </div>
+        <div class="column-2 w-col w-col-3"><img src="assets/images/postive2.png" loading="lazy" width="64" alt="">
+            <div class="text-block-4">{{langService.labels['content.label.confidenceSimplicityInTheBuyingProcess']}}</div>
+        </div>
+        <div class="column-3 w-col w-col-3"><img src="assets/images/postive3.png" loading="lazy" width="56" alt="">
+            <div class="text-block-5">{{langService.labels['content.label.tangibleProofOfPerformanceClaims']}}</div>
+        </div>
+        <div class="column-4 w-col w-col-3"><img src="assets/images/positive4.png" loading="lazy" width="49" alt="">
+            <div class="text-block-6">{{langService.labels['content.label.demonstrationOfPerformanceOfProductFactory']}}</div>
+        </div>
+    </div>
+    <div class="w-container"></div>
+</div>
+
+<div class="columns w-row font-sen">
+    <div class="w-col w-col-2"></div>
+    <div class="w-col w-col-8">
+        <div class="w-form">
+
+            <label for="name" class="field-label">{{langService.labels['search.form.label.searchCertificateNumber']}}</label>
+            <input type="text" id="bvmCertificateNumber" name="bvmCertificateNumber"
+                ng-model="certificateSearchCriteria.bvmCertificateNumber" autocomplete="off" class="text-field w-input"
+                maxlength="30" placeholder="">
+            <label for="email" class="field-label-2">{{langService.labels['search.form.label.searchProductName']}}</label>
+            <input type="text" id="bvmProductName" name="bvmProductName"
+                ng-model="certificateSearchCriteria.bvmProductName" autocomplete="off" class="text-field-2 w-input"
+                maxlength="200" placeholder="">
+            <input type="submit"
+                style="border: 1px solid #FFF !important;border:none; outline:none !important; background-color: transparent !important;-webkit-appearance: none;display: inline-block;padding: 9px 15px;color: white;line-height: inherit; "
+                value="{{langService.labels['search.form.label.submitButton']}}" id="searchCertificateId" autofocus ng-click="searchBVMCertificate()"
+                data-wait="Please wait..." class="submit-button">
+           
+            <div class="w-form-done">
+                <div>Thank you! Your submission has been received!</div>
+            </div>
+            <div class="w-form-fail">
+
+                <div>Oops! Something went wrong while submitting the form.</div>
+            </div>
+        </div>
+    </div>
+    <div class="w-col w-col-2"></div>
+</div>
+
+<div id="whatsbvmark" class="shop-local-section">
+    <div class="container-2 w-container">
+        <h1><strong class="bold-text font-sen">{{langService.labels['heading.label.whatAreTheBvMarkSchemes']}}</strong></h1>
+    </div>
+    <div class="container shop-local-container">
+        <div class="shop-local-wrapper">
+            <div class="shop-local-right">
+                <div class="shop-local-content-wrapper font-sen">
+                    <h2 class="shop-local-heading">{{langService.labels['heading.label.BvVerification']}}</h2>
+                    <p class="paragraph-2">
+                        {{langService.labels['content.label.bvVerificationContent']}} <a
+                            href="https://www.cps.bureauveritas.com/needs/bv-mark" class="link-6" target="_blank">{{langService.labels['content.label.readMore']}}</a>
+                    </p>
+                    <h2 class="shop-local-heading">{{langService.labels['heading.label.BvCertification']}}</h2>
+                    <p class="paragraph-2">
+                        {{langService.labels['content.label.bvCertificationContent']}}
+                        <a href="https://www.cps.bureauveritas.com/needs/bv-mark" class="link-6" target="_blank">{{langService.labels['content.label.readMore']}}</a>
+                    </p>
+                    <h2 class="shop-local-heading">{{langService.labels['heading.label.BvCybersecurity']}}</h2>
+                    <p class="paragraph-2">
+                       {{langService.labels['content.label.bvCybersecurityContent']}}
+                    </p><br />
+                    <h2 class="shop-local-heading">{{langService.labels['heading.label.BvGreenMark']}}</h2>
+                    <p class="paragraph-2">
+                       {{langService.labels['content.label.bvGreenMarkContent']}}
+                    </p>
+
+                    <h2 class="shop-local-heading">{{langService.labels['heading.label.BvPrcessCertified']}}</h2>
+                    <p class="paragraph-2">
+                       {{langService.labels['content.label.bvPrcessCertifiedContent']}}
+                    </p>
+
+                </div>
+            </div>
+            <div class="shop-local-left"></div>
+        </div>
+    </div>
+</div>
+
+<div class="safe-section">
+    <div class="container">
+        <div class="safe-wrapper"><img src="images/BV-Logo_White-01.png" loading="lazy" width="102" sizes="102px"
+                srcset="assets/images/BV-Logo_White-01-p-500.png 500w, assets/images/BV-Logo_White-01-p-800.png 800w, assets/images/BV-Logo_White-01-p-1080.png 1080w,  assets/images/BV-Logo_White-01-p-1600.png 1600w,  assets/images/BV-Logo_White-01.png 1806w"
+                alt="" class="image-3">
+            <h2 class="safe-heading font-sen">Bureau Veritas CPS</h2>
+            <p class="safe-paragraph">{{langService.labels['content.label.bureauVeritasCps']}}</p>
+            <div class="safe-button-wrapper">
+                <a href="https://www.cps.bureauveritas.com/" target="_blank"
+                    class="btn light hero safe w-button font-sen" style="border-radius:.25rem !important;">www.cps.bureauveritas.com</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Add footer component -->
+ <!-- <app-footer></app-footer> -->
+

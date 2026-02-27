@@ -1,0 +1,89 @@
+<div class="menu-wrapper">
+    <div data-collapse="medium" data-animation="over-right" data-duration="400" role="banner" class="navbar w-nav">
+        <div class="container" style="max-width: 1342px !important;">
+            <div class="nav-wrapper">
+                <a href="index.html" aria-current="page" class="brand w-nav-brand w--current">
+
+                    <img style="margin-top: -5px; max-width: 76% !important;"
+                        src="images/BV-Logo_White-01.png?ngExternal" width="57" sizes="(max-width: 479px) 100vw, 57px"
+                        srcset="
+              assets/images/BV-Logo_White-01-p-500.png?ngExternal,
+              assets/images/BV-Logo_White-01-p-800.png?ngExternal 800w,
+              images/BV-Logo_White-01-p-1080.png?ngExternal,
+              images/BV-Logo_White-01-p-1600.png?ngExternal 1600w,
+              images/BV-Logo_White-01.png?ngExternal
+            " alt="BV Logo" />
+                </a>
+
+                <div class="cart-nav-wrapper" style="height: 65px;">
+                    <nav role="navigation" class="nav-menu w-nav-menu">
+
+                        <!-- <a href="#whatsbvmark" style="margin-top: -10px;" class="nav-link w-nav-link font-sen">
+                            {{langService.labels['heading.label.whatIsTheBvMark']}} -->
+
+                            <a href="#" (click)="scrollToSection();$event.preventDefault()"  class="nav-link w-nav-link font-sen">
+                            {{langService.labels['heading.label.whatIsTheBvMark']}}
+                        </a>
+                    </nav>
+                    <div class="nav-button w-nav-button">
+                        <div class="w-icon-nav-menu"></div>
+                    </div>
+
+                    <div class="language-switcher-language-url site-lang block block-language block-language-blocklanguage-interface is-custom"
+                        id="block-languageswitcher" role="navigation"
+                        style="visibility: visible; height: 55px; margin-top: -10px; margin-right: -45px;">
+                        <dl>
+                            <dd class="site-lang--list" value="active" style="display: none;">
+                                <ul>
+                                    <li data-drupal-link-system-path="<front>" class="en is-active" value="en"
+                                        style="margin-bottom: 0px !important;">
+                                        <a id="langListVal1" class="language-link is-active" hreflang="en"
+                                            data-drupal-link-system-path="<front>"
+                                            (click)="updateSelectedLocale1($event.target)">en</a>
+                                    </li>
+                                    <li data-drupal-link-system-path="<front>" class="fr" value="fr"
+                                        style="margin-bottom: 0px !important;">
+                                        <a id="langListVal2" class="language-link" hreflang="fr"
+                                            data-drupal-link-system-path="<front>"
+                                            (click)="updateSelectedLocale1($event.target)">fr</a>
+                                    </li>
+                                    <li data-drupal-link-system-path="<front>" class="de" value="de"
+                                        style="margin-bottom: 0px !important;">
+                                        <a id="langListVal3" class="language-link" hreflang="de"
+                                            data-drupal-link-system-path="<front>"
+                                            (click)="updateSelectedLocale1($event.target)">de</a>
+                                    </li>
+                                    <li data-drupal-link-system-path="<front>" class="cn" value="cn"
+                                        style="margin-bottom: 0px !important;">
+                                        <a id="langListVal4" class="language-link" hreflang="cn"
+                                            data-drupal-link-system-path="<front>"
+                                            (click)="updateSelectedLocale1($event.target)">cn</a>
+                                    </li>
+                                    <li data-drupal-link-system-path="<front>" class="pl" value="pl"
+                                        style="margin-bottom: 0px !important;">
+                                        <a id="langListVal5" class="language-link" hreflang="pl"
+                                            data-drupal-link-system-path="<front>"
+                                            (click)="updateSelectedLocale1($event.target)">pl</a>
+                                    </li>
+
+                                </ul>
+                            </dd>
+
+                            <!-- <dt class="site-lang--current" (click)="openLangDropdown()">{{selectedLang}}</dt> -->
+
+                            <dt class="site-lang--current" (click)="openLangDropdown()">{{langService.selectedLang}}
+                            </dt>
+                        </dl>
+                        <select id="langVal">
+                            <option value="fr">fr</option>
+                            <option value="de">de</option>
+                            <option value="cn">cn</option>
+                            <option value="pl">pl</option>
+                            <option value="en" selected="selected">en</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
